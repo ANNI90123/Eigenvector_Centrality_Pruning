@@ -1,0 +1,7 @@
+tensorflow
+numpy
+matplotlib
+seaborn
+pandas
+h5py
+scienceplots

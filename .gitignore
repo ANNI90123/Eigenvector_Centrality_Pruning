@@ -1,0 +1,12 @@
+# Local virtual env
+.venv/
+venv/
+
+# Marimo + Python cache
+__marimo__/
+__pycache__/
+
+# Python bytecode
+*.pyc
+*.pyo
+*.pyd
